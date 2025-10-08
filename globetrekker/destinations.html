@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta description="Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magni facere, quis quod praesentium reprehenderit libero cum autem labore, sit nisi eius impedit tempore blanditiis ex molestiae placeat maiores itaque inventore?">
+    <title>Globe Trekker</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+    
+</head>
+<body>
+     <nav>
+        <div class="logo">
+            <a href="./index.html"><img src="assets/images/globetrekker.png" alt="Globe Trekker Logo"></a>
+        </div>
+
+        <div class="links" id="myLinks">
+            <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li class="active"><a href="./destinations.html">Destination</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </div>
+        
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+        
+    </nav>
+
+
+
+   <main class = "destination-section">
+        <h1>Destinations</h1>
+        <div class="destinations">
+            <div class="place mountains">
+                <img src="assets/images/mountain.jpg" alt="mountain" />
+                <h3>Mountain</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa amet cupiditate dignissimos illum, possimus, atque cum recusandae corrupti consequatur error ullam natus, consequuntur nesciunt aliquam. Labore nemo aliquam sint tempore!</p>
+                <button id="bookBtn" onclick="book('Mountain')" type="submit">Book Now</button>
+            </div>
+            <div class="place city">
+                <img src="assets/images/city.jpg" alt="city" />
+                <h3>City</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa amet cupiditate dignissimos illum, possimus, atque cum recusandae corrupti consequatur error ullam natus, consequuntur nesciunt aliquam. Labore nemo aliquam sint tempore!</p>
+                <button id="bookBtn" onclick="book('City')" type="submit">Book Now</button>
+            </div>
+            <div class="place beach">
+                <img src="assets/images/beach.jpg" alt="beach" />
+                <h3>Beach</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa amet cupiditate dignissimos illum, possimus, atque cum recusandae corrupti consequatur error ullam natus, consequuntur nesciunt aliquam. Labore nemo aliquam sint tempore!</p>
+                <button id="bookBtn" onclick="book('Beach')" type="submit">Book Now</button>
+            </div>
+            <div class="place mountains">
+                <img src="assets/images/mountain.jpg" alt="mountain" />
+                <h3>Mountain</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa amet cupiditate dignissimos illum, possimus, atque cum recusandae corrupti consequatur error ullam natus, consequuntur nesciunt aliquam. Labore nemo aliquam sint tempore!</p>
+                <button id="bookBtn" onclick="book('Mountain')" type="submit">Book Now</button>
+            </div>
+            <div class="place city">
+                <img src="assets/images/city.jpg" alt="city" />
+                <h3>City</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa amet cupiditate dignissimos illum, possimus, atque cum recusandae corrupti consequatur error ullam natus, consequuntur nesciunt aliquam. Labore nemo aliquam sint tempore!</p>
+                <button id="bookBtn" onclick="book('City')" type="submit">Book Now</button>
+            </div>
+            <div class="place beach">
+                <img src="assets/images/beach.jpg" alt="beach" />
+                <h3>Beach</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa amet cupiditate dignissimos illum, possimus, atque cum recusandae corrupti consequatur error ullam natus, consequuntur nesciunt aliquam. Labore nemo aliquam sint tempore!</p>
+                <button id="bookBtn" onclick="book('Beach')" type="submit">Book Now</button>
+            </div>
+        </div>
+    
+   </main>
+    
+    <footer class="footer-item">
+        <p>Copyright © 2025 GlobeTrekker. All rights reserved.</p>
+        <div class="icons">
+            <img src="./assets/images/facebook.svg" alt="Facebook">
+            <img src="./assets/images/linkedin.svg" alt="LinkedIn">
+            <img src="./assets/images/ytb.svg" alt="Youtube">
+            <img src="./assets/images/tweeter.svg" alt="twitter">
+        </div>
+    </footer>
+
+        <!-- The Modal -->
+    <div id="myModal" class="modal">
+
+    <!-- Modal content -->
+    <div class="modal-content">
+        <h4>Booking Information</h4>
+        <span class="close">&times;</span>
+        <div class="content">
+            <label>Destination: <span id="destination"></span></label>
+            <label>Name: <input type="text" id="fullName"></label>
+        </div>
+        <div id="name-error "></div>
+        <button onclick="submit(event)" >Submit</button>
+    </div>
+
+    </div>
+
+
+    <script src="index.js"></script>
+    <script>
+        
+        const modal = document.getElementById("myModal");
+        const destination = document.getElementById('destination')
+        const fullName = document.getElementById('fullName');
+        const nameError = document.getElementById('name-error');
+    
+        function book(location) {
+            destination.innerHTML = location
+            fullName.value = ''
+            modal.style.display = "block";
+            
+        }
+
+        function submit() {
+            event.preventDefault()
+ 
+            
+            if (!fullName.value) {
+                nameError.innerHTML = 'Name is required!'
+            } else {
+                nameError.innerHTML = ''  
+            }
+
+            if (fullName.value) {
+
+                const data = {
+                    destination: destination.innerHTML,
+                    name: fullName.value
+                }
+
+                alert(`Thank you ${ data.name }, your booking to ${ data.destination } is confirmed! `)
+                modal.style.display = 'none'
+            }
+        }
+    </script>
+</body>
+</html>

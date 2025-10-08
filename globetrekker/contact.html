@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta description="Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magni facere, quis quod praesentium reprehenderit libero cum autem labore, sit nisi eius impedit tempore blanditiis ex molestiae placeat maiores itaque inventore?">
+    <title>Globe Trekker</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');</style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <a href="./index.html"><img src="assets/images/globetrekker.png" alt="Globe Trekker Logo"></a>
+        </div>
+
+        <div class="links" id="myLinks">
+            <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./destinations.html">Destination</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li class="active"><a href="./contact.html">Contact</a></li>
+            </ul>
+        </div>
+        
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+        
+    </nav>
+
+    <section class="contact">  
+    
+    <div class="contact-form">
+        <form action="/" id="form">
+            <h1>Get in touch</h1>
+            <div class="content">
+                <div class="input-field">
+                    <label for="name">Full Name</label>
+                    <input type="text" name="fullName" id="fullName" autocomplete="off" />
+                    <span class="error-message" id="name-error"></span>
+                </div>
+
+                <div class="input-field">
+                    <label for="email">Email</label>
+                    <input type="text" name="email" id="email" autocomplete="off" />
+                    <span class="error-message" id="email-error"></span>
+                </div>
+
+                <div class="input-field">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="6" name="message" autocomplete="off"></textarea>
+                    <span class="error-message" id="message-error"></span>
+                </div>
+ 
+                <button id="submitBtn" onclick="submitForm(event)" type="submit">Submit</button>
+                
+            </div>
+        </form>
+
+    </div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3883.8736553008657!2d120.98866420237466!3d14.570325740986366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c981a7f00001%3A0x54052bc7c2b96987!2sElite%20Software%20and%20Data%20Security%2C%20Inc.!5e0!3m2!1sen!2sph!4v1759857776486!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    
+    <footer class="footer-item">
+        <p>Copyright © 2025 GlobeTrekker. All rights reserved.</p>
+        <div class="icons">
+            <img src="./assets/images/facebook.svg" alt="Facebook">
+            <img src="./assets/images/linkedin.svg" alt="LinkedIn">
+            <img src="./assets/images/ytb.svg" alt="Youtube">
+            <img src="./assets/images/tweeter.svg" alt="twitter">
+        </div>
+        
+        
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
